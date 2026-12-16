@@ -22,6 +22,12 @@ Lead prospecting panel for a web design agency: finds local businesses with no w
 **[🦷 Sistema NEMAX](https://github.com/itsnetomaset/sistema-nemax)** · [website](https://sistemanemax.com.br)
 Multi-tenant SaaS for dental and health clinics, in production with paying customers. Database per tenant, field-level AES-256-GCM encryption, subscription billing and automated onboarding. PHP 8.3 and MariaDB.
 
+**[🌩️ N_G Precision in Lightning Risk](https://github.com/itsnetomaset/ng-lightning-risk-brazil)**
+Data study: how precise does lightning density need to be in a risk assessment? Split-sample test on NASA satellite data for 5,564 Brazilian municipalities, linked to the SPDA tool's risk engine. Outside the North, most variation inside municipalities is noise, and precision matters mainly for small buildings. Python.
+
+**[✈️ Contributing Factors in Aviation Accidents](https://github.com/itsnetomaset/cenipa-fatores-contribuintes)**
+Data study: which factors appear together in 1,627 Brazilian civil aviation accidents? Network analysis of CENIPA open data with a null model and robustness checks: 43 of 528 pairs hold up. Python.
+
 ### Data and AI (in progress)
 
 Currently pursuing an MBA in Data Science, Artificial Intelligence and Analytics at USP/Esalq. Coursework so far:
