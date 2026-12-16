@@ -22,6 +22,15 @@ Lead prospecting panel for a web design agency: finds local businesses with no w
 **[🦷 Sistema NEMAX](https://github.com/itsnetomaset/sistema-nemax)** · [website](https://sistemanemax.com.br)
 Multi-tenant SaaS for dental and health clinics, in production with paying customers. Database per tenant, field-level AES-256-GCM encryption, subscription billing and automated onboarding. PHP 8.3 and MariaDB.
 
+### Data and AI (in progress)
+
+Currently pursuing an MBA in Data Science, Artificial Intelligence and Analytics at USP/Esalq. Coursework so far:
+
+- **Python and machine learning foundations**: choosing techniques by variable type and goal
+- **Statistics**: descriptive statistics, probability distributions and hypothesis testing
+- **Business intelligence**: dashboard planning, fact/dimension modeling, data governance and LGPD (Brazil's data protection law)
+- **Social network analysis**: centrality metrics and community detection
+
 ### Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -34,6 +43,7 @@ Multi-tenant SaaS for dental and health clinics, in production with paying custo
 
 ### Background
 
+- MBA in Data Science, Artificial Intelligence and Analytics, USP/Esalq (in progress)
 - B.Sc. Electrical Engineering (degree validated by WES Canada) · MBA in Leadership and People Management
 - Postgraduate studies in Law and Artificial Intelligence
 - 18+ years in aviation operations as a senior air traffic controller, supervisor and on-the-job training instructor
